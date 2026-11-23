@@ -56,8 +56,8 @@
   "parses": true
  },
  "https://post-tenebras-lire.net/human.json": {
-  "status": 200,
-  "parses": true
+  "status": null,
+  "robots": true
  },
  "https://raniz.blog/human.json": {
   "status": 404,

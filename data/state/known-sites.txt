@@ -7,6 +7,7 @@
 4cm3.dev
 56k.es
 727bikepacking.fr
+73pctgeek.com
 82mhz.net
 a-catgirl-dev.github.io
 a-catgirl.dev
@@ -658,6 +659,7 @@ geensnor.nl
 gemeinsamer.computerbetrug.jetzt
 genma.fr
 geobert.fr
+geohipster.com
 georg.avistats.de
 georgiker.com
 gepasi.org
@@ -738,6 +740,7 @@ henry.codes
 henryleach.com
 herebox.org
 hexmhell.writeas.com
+heycuauh.com
 heyloura.com
 hicks.design
 hidde.blog
@@ -1318,6 +1321,7 @@ post-tenebras-lire.net
 posts.decontextualize.com
 powazek.com
 press.k49.fr.nf
+pretendtypewriter.bearblog.dev
 programmaticallyspeaking.com
 psanxiao.com/blog.html
 punchingrobots.com
@@ -1526,6 +1530,7 @@ sparnam-harris.com
 splint.rs
 spod.cx
 sprocketfox.io
+stackofgoats.studio
 stamen.com
 standblog.org
 starforge.co.uk
@@ -1669,6 +1674,7 @@ undef.me
 unixdigest.com
 unsoundedupdates.tumblr.com
 unsung.aresluna.org
+untrusem.party
 uruky.com
 usebox.net/jjm/blog
 ussjoin.com

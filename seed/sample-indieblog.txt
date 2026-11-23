@@ -54,7 +54,6 @@ http://catswhisker.xyz/
 http://cattsmall.com/
 http://cdn.masterorganicchemistry.com/
 http://cdrom.ca/
-http://christina.is/
 http://christopher-beckham.github.io/
 http://christophermeiklejohn.com/
 http://chriszetter.com/
@@ -219,6 +218,7 @@ http://sophiebits.com/
 http://sound-of-silence.com/
 http://speedysnail.com/
 http://sprout.rupy.se/
+http://ssp.impulsetrain.com/
 http://stffrdhrn.github.io/
 http://stroobants.dev/rss.xml
 http://struanfraser.co.uk/blog
@@ -304,6 +304,7 @@ http://www.strchr.com/
 http://www.streamhead.com/
 http://www.thiswildcuriosity.com/
 http://www.tiago.tf/thoughts
+http://www.trickjarrett.com/
 http://www.tysonmaly.com/
 http://www.uraimo.com/
 http://www.vaines.org/
@@ -427,6 +428,7 @@ https://alanralph.co.uk/
 https://albertogalca.com/
 https://alden.page/
 https://aldur.blog/
+https://alecmuffett.com/
 https://aleemshaun.com/
 https://aleksei.dev/
 https://alesandroortiz.com/
@@ -507,6 +509,7 @@ https://andlukyane.com//
 https://andre.lackmann.net/posts/
 https://andreabergia.com/
 https://andreacorinti.com/
+https://andreagao.com/
 https://andreas.heigl.org/
 https://andreasthinks.me/
 https://andreazanchetta.net/
@@ -585,7 +588,6 @@ https://aphyr.com/
 https://apiratelifefor.me/
 https://apogliaghi.com/
 https://appalachianground.com/
-https://appellationbeer.com/blog
 https://appsec.space/
 https://apreche.space/
 https://apurva-shukla.me/
@@ -679,7 +681,6 @@ https://babumenos.com/SPDR/
 https://bacardi55.io/
 https://bacardi55.io/posts/
 https://baccyflap.com/prs/blog
-https://backdrifting.net/
 https://backendhance.com/en/blog/
 https://bad-concurrency.blogspot.com/
 https://baderb.me/
@@ -709,12 +710,14 @@ https://bastibe.de/
 https://battlepenguin.com/
 https://baty.net/
 https://baty.net/posts
+https://bayesianneuron.com/
 https://bbrks.me/
 https://bcantrill.dtrace.org/
 https://be-jo.net/
 https://bearbin.net/blog/
 https://beathagenlocher.com/
 https://beautyofmathematics.com/
+https://becker.wales/
 https://beesbuzz.biz/
 https://beetleypete.com/
 https://beew.me/
@@ -757,6 +760,7 @@ https://bergie.iki.fi/
 https://bernd.dev/
 https://bernsteinbear.com/
 https://berthub.eu/articles/
+https://bertwagner.com/
 https://bethefuture.space/
 https://beuke.org/
 https://bewilde.red/
@@ -772,12 +776,12 @@ https://bight.dev/
 https://bill.harding.blog/
 https://billson.me/
 https://billwadge.com/
-https://billy.barrow.nz/blog
 https://binarydigit.net/
 https://binaryigor.com/
 https://binyam.in/
 https://bio.amoo.se/
 https://birchtree.me/
+https://birming.com/
 https://bisha.neocities.org/blog
 https://bitcicle.com/
 https://bitinn.net/
@@ -975,7 +979,6 @@ https://blog.minchin.ca/
 https://blog.mocoso.co.uk/
 https://blog.mollywhite.net/
 https://blog.muffn.io/posts/
-https://blog.narf.ssji.net/
 https://blog.nawaz.org/
 https://blog.ncase.me/
 https://blog.nelhage.com/post/
@@ -1033,7 +1036,6 @@ https://blog.senko.net/
 https://blog.setale.me/
 https://blog.shadura.me/
 https://blog.shaishav.kr/
-https://blog.shannonkay.com/
 https://blog.sherriw.com/
 https://blog.shr4pnel.com/
 https://blog.singleton.io/
@@ -1098,6 +1100,7 @@ https://blog.zakkemble.net/
 https://blog.zarfhome.com/
 https://blog.zawodny.com/
 https://blog.zedas.fr/
+https://blog.zmh.org/
 https://blog.ztec.fr/en/
 https://blog.zwindler.fr/
 https://bloggingintensifies.com/
@@ -1123,8 +1126,8 @@ https://bojanvidanovic.com/
 https://bongotwisty.uk/
 https://bookmaniac.org/
 https://bor0.wordpress.com/
-https://boris.kourtoukov.com/
 https://borodust.org/
+https://bostonenginerd.com/
 https://botondballo.wordpress.com/
 https://bottledaux.com/
 https://bower.sh/
@@ -1227,6 +1230,7 @@ https://carmenh.dev/
 https://carol.gg/
 https://carolgrilo.com.br/
 https://carolinemsteele.com/
+https://carrot.tw/
 https://cascadiainspired.com/
 https://caseyhandmer.wordpress.com/
 https://caseysoftware.com/
@@ -1235,7 +1239,6 @@ https://cassey.dev/
 https://cassidoo.co/
 https://cassidyjames.com/
 https://casualwalker.com/
-https://catalins.tech/
 https://caterina.net/
 https://cathydutton.co.uk/
 https://catlewis.com/
@@ -1344,6 +1347,7 @@ https://cmichel.io/
 https://cobb.land/
 https://cocoweb.fr/
 https://codakuma.com/
+https://code.dblock.org/
 https://code.sgo.to/
 https://code.zikani.me/
 https://codeblog.jonskeet.uk/
@@ -1365,11 +1369,13 @@ https://coles.codes/
 https://colincogle.name/blog/
 https://colinwalker.blog/
 https://collantes.us/
+https://colly.com/
 https://colobu.com/
 https://componenthouse.com/
 https://conatusprinciple.blog/
 https://concertman-github-io.pages.dev/
 https://conductofcode.io/
+https://connermccall.com/
 https://conniesue.me/
 https://connortumbleson.com/
 https://conoroneill.net/
@@ -1508,6 +1514,7 @@ https://davidan.dev/
 https://davidanguita.name/
 https://davidbeesley.co.uk/
 https://davidcel.is/
+https://daviddaniels.com/
 https://davidduchemin.com/
 https://davideisinger.com/
 https://davidffisher.com/
@@ -1638,7 +1645,6 @@ https://doserver.top/
 https://dospuntostr.es/en/
 https://dostoynikov.bearblog.dev/
 https://dostoynikov.com/
-https://dotat.at/@/blog.html
 https://doug.pub/
 https://dougbeal.com/
 https://dracos.co.uk/
@@ -1681,9 +1687,7 @@ https://dynomight.net/
 https://dystroy.org/blog
 https://dziurdzia.pl/
 https://e-dorigatti.github.io/
-https://e-dt.xyz/
 https://eaf4.com/
-https://eamag.me/
 https://earth.hoyd.net/
 https://easyperf.net/
 https://eay.cc/
@@ -1695,6 +1699,7 @@ https://eden.bearblog.dev/
 https://edjohnsonwilliams.co.uk/
 https://edleeman.co.uk/
 https://edoardob.blog/
+https://educatedkanak.de/
 https://eev.ee/
 https://eevis.codes/blog
 https://efertone.me/
@@ -1798,9 +1803,9 @@ https://fabiensanglard.net/
 https://fabisevi.ch/
 https://faehnri.ch/
 https://fakegeekboy.wordpress.com/
+https://falakgala.dev/writing
 https://fale.io/
 https://fantinel.dev/
-https://farrant.me/
 https://fasterthanli.me/
 https://fatihkalifa.com/
 https://fberriman.com/
@@ -1987,7 +1992,6 @@ https://grifel.dev/
 https://griff.steni.us/
 https://grumpygamer.com/
 https://gsthnz.com/
-https://gu5.org/
 https://gui.do/
 https://guilhermesimoes.github.io/
 https://guissmo.com/
@@ -2026,7 +2030,6 @@ https://harihareswara.net/rss/
 https://haripm.com/
 https://harper.blog/
 https://harrisonbroadbent.com/
-https://harrisongg.com/
 https://harrycresswell.com/
 https://hartenfeller.dev/
 https://hashrust.com/
@@ -2036,7 +2039,6 @@ https://hawksley.dev/
 https://hazelweakly.me/
 https://hdoro.dev/
 https://hearthwilde.com/
-https://hecanjog.com/
 https://heckmeck.de/
 https://heidenstedt.org/
 https://heidiwaterhouse.com/
@@ -2062,6 +2064,7 @@ https://herman.bearblog.dev/
 https://hertig.blog/
 https://hey.georgie.nu/
 https://heydingus.net/
+https://heydonworks.com/
 https://heyjonny.dev/
 https://heyloura.com/
 https://heyrick.eu/blog/
@@ -2131,6 +2134,7 @@ https://iblaine.github.io/
 https://ibob.bg/
 https://idea.popcount.org/
 https://ideatrash.net/
+https://ides.dev/
 https://idiolect.org.uk/notes
 https://idiot.fyi/
 https://idkwhojamesis.com/
@@ -2180,10 +2184,10 @@ https://invisibleup.com/
 https://iridakos.com/
 https://irongeek.net/
 https://isaacpatternproject.com/blog
-https://isellsoap.net/
 https://ishan.co/
 https://ishan.page/
 https://islandinthenet.com/
+https://isrl.in/
 https://isthisit.nz/
 https://itemelkov.com/
 https://ithoughthecamewithyou.com/
@@ -2274,7 +2278,6 @@ https://jasper.tandy.is/
 https://javier.computer/feed.xml
 https://javiergarmon.com/
 https://jaydip.me/
-https://jc0b.computer/?utm_source=rss
 https://jcarlosroldan.com/rss
 https://jcpretorius.com/blog
 https://jcs.org/
@@ -2299,7 +2302,6 @@ https://jeremybassetti.com/
 https://jeremyfelt.com/
 https://jeremykun.com/
 https://jeremysarber.com/
-https://jeremywakeman.net/
 https://jeroensangers.com/
 https://jeromesalimao.com/
 https://jerrygamblin.com/
@@ -2467,7 +2469,7 @@ https://kandr3s.co/
 https://kangminsuk.com/
 https://kangminsuk.com/blog/
 https://karagila.org/
-https://karecha.com/
+https://karlherrick.com/
 https://karlkoch.me/
 https://karlwilcox.com/
 https://karmanyaah.malhotra.cc/
@@ -2546,6 +2548,7 @@ https://krabf.com/
 https://krebsonsecurity.com/
 https://kristaps.me/
 https://kryptokommun.ist/
+https://krzysztofzuraw.com/
 https://ksenialeksakova.com/
 https://kubuzetto.github.io/
 https://kuemmerle.name/
@@ -2573,6 +2576,7 @@ https://lalitm.com/
 https://lambdacreate.com/
 https://lambdaland.org/
 https://lameazoid.com/
+https://langsoul.com/
 https://languagelog.ldc.upenn.edu/nll
 https://lanius.dev//
 https://lanziani.com/
@@ -2614,7 +2618,6 @@ https://leewendao.otterstack.cn/
 https://left4code.neocities.org/
 https://leilukin.com/
 https://leivajd.com/
-https://lemonfold.io/blog/lemonfold.io
 https://lengrand.fr/
 https://leomax.fyi/
 https://leonid.shevtsov.me/
@@ -2670,7 +2673,6 @@ https://log.0x21.biz/
 https://log.bahnfreikartoffelbrei.de/
 https://log.schemescape.com/
 https://loganmarchione.com/
-https://logical.li/
 https://loige.co/
 https://longest.voyage/
 https://longstride.net/
@@ -2679,6 +2681,7 @@ https://longzero.com/
 https://lopespm.com/
 https://lord.technology/
 https://lordmatt.co.uk/
+https://lorendb.dev/
 https://lornajane.net/
 https://lostfocus.de/
 https://lostletters.neocities.org/
@@ -2770,12 +2773,12 @@ https://malura.de/
 https://manaworm.com/
 https://manualdousuario.net/
 https://manuel-strehl.de/
-https://manuel.is/posts/
 https://manuel.kiessling.net/
 https://manuelmoreale.com/
 https://manypossibilities.net/
 https://maple.pet/blog
 https://mar.codes/
+https://marcastbury.com/
 https://marcel.io/
 https://marcelv.net/
 https://marcgoertz.de/
@@ -2791,7 +2794,6 @@ https://marcysutton.com/
 https://marginhound.com/
 https://marijkeluttekes.dev/blog/articles/
 https://marilynonaroll.wordpress.com/
-https://mariocarrion.com/
 https://mariosfakiolas.com/
 https://mariovillalobos.com/feed.xml
 https://marisa.club/
@@ -2833,6 +2835,7 @@ https://mathbabe.org/
 https://mathieu.deraedt.dev/
 https://mathieularose.com/
 https://matija.suklje.name/
+https://matizeta.com/
 https://matklad.github.io/
 https://matsimitsu.com/
 https://matt-rickard.com/
@@ -2917,7 +2920,6 @@ https://melkat.blog/
 https://melodisi.com/
 https://memalign.github.io/index.html
 https://memex.naughtons.org/
-https://memory.elliott.computer/
 https://memoryofsnow.com/
 https://memozine.me/
 https://mensfeld.pl/
@@ -2988,6 +2990,7 @@ https://miparnisariblog.wordpress.com/
 https://mirekdlugosz.com/
 https://mirocupak.com/
 https://mirroredworld.bearblog.dev/
+https://mirthe.org/blog
 https://miscdotgeek.com/
 https://misener.org/
 https://miso.town/
@@ -3005,7 +3008,6 @@ https://mmazzarolo.com/
 https://mmmx.cloud/
 https://moddedbear.com/
 https://moddedbear.com/blog/
-https://modusmundi.com/
 https://mohibulsblog.netlify.app/
 https://mokacoding.com/
 https://mokkograd.net/
@@ -3059,7 +3061,6 @@ https://multiline.co/mment
 https://murphyslab.ca/notes/
 https://murtezayesil.me/
 https://muscaw.dev/
-https://musings.martyn.berlin/
 https://musings.thedataareclean.com/
 https://musingsfromatangledmind.com/
 https://muxup.com/
@@ -3148,6 +3149,7 @@ https://nfraprado.net/
 https://ngonella.com/
 https://nhgardensolutions.wordpress.com/
 https://nice-marmot.net/rss.xml
+https://nicholashopper.com/
 https://nicj.net/
 https://nick.scialli.me/
 https://nick64.me/
@@ -3239,6 +3241,7 @@ https://ochagavia.nl/
 https://ociaw.com/
 https://ocramius.github.io/
 https://odongo.pl/
+https://odonnellweb.com/pelican/
 https://offbyone.us/
 https://offgrid-woodbutcher.blogspot.com/
 https://oh-no.ooo/
@@ -3261,7 +3264,6 @@ https://onepointzero.com/
 https://onestarrynight.com/
 https://onionblaze.com/blog
 https://oo.svbtle.com/
-https://op111.net/
 https://open-time.net/
 https://openpluto.com/
 https://opensourcemusings.com/
@@ -3383,7 +3385,6 @@ https://philipwalton.com/
 https://philna.sh/
 https://philwilson.org/
 https://phloe.co/
-https://phoenixtrap.com/
 https://photos.raygrasso.com/
 https://piccalil.li/
 https://pierre.io/
@@ -3392,6 +3393,7 @@ https://pikselkraft.fr/
 https://pilabor.com/
 https://pilledtexts.com/
 https://pimoore.ca/
+https://pin2.io/
 https://pinkgallica.com/
 https://piperhaywood.com/
 https://piraces.dev/
@@ -3445,7 +3447,6 @@ https://programming.bogdanbucur.eu/
 https://prologuist.blogspot.com/
 https://protesilaos.com/news
 https://protokoll-01.pages.dev/
-https://prry.uk/
 https://prtksxna.com/
 https://psocha.co.uk/
 https://ptrbrynt.com/
@@ -3543,7 +3544,6 @@ https://renkotsuban.com/
 https://renpowell.com/
 https://repetitions.de/posts/
 https://reprog.wordpress.com/
-https://resumismo.blog.br/
 https://retiredmartin.com/
 https://revi.blog/
 https://rewiring.bearblog.dev/rss/
@@ -3557,7 +3557,6 @@ https://richlyevocative.net/
 https://richteenager.mataroa.blog/
 https://ricos.site/
 https://riffraff.info/
-https://rinzewind.org/blog-es/
 https://rishidass.net/
 https://rishigoomar.com/
 https://rishikeshs.com/
@@ -3610,7 +3609,6 @@ https://rolandog.com/
 https://rolisz.ro/
 https://rollingsteeltent.blogspot.com/
 https://rolltop-indigo.blogspot.com/
-https://romanvesely.com/
 https://romanzipp.com/
 https://ronaldsvilcins.com/
 https://rosano.ca/
@@ -3638,6 +3636,7 @@ https://rupertmckay.com/
 https://rushter.com/blog/feed/
 https://rusingh.com/
 https://ruslanspivak.com/
+https://russell.ballestrini.net/
 https://rustredriver.com/feed.xml
 https://rustyruinjournal.net/
 https://rwblickhan.org/
@@ -3654,6 +3653,7 @@ https://s73.girv.in/
 https://saccade.com/blog
 https://sachachua.com/blog/feed/
 https://saeedesmaili.com/
+https://sahajsarup.com/
 https://sal.dev/
 https://saladblog.neocities.org/
 https://salem.io/
@@ -3753,6 +3753,7 @@ https://sethlouis.dev/
 https://sethw.xyz/
 https://sevenoutoften.co.uk/
 https://sgillies.net/
+https://shadow.sombragris.org/
 https://shadowfacts.net/
 https://shadowsandsatin.wordpress.com/
 https://shahaliyev.org/
@@ -3772,7 +3773,6 @@ https://shefali.dev/
 https://shellsharks.com/
 https://shen.hong.io/
 https://shendrick.net/
-https://shiara.antarat.com/
 https://shime.sh/
 https://shipit.dev/
 https://shivering-isles.com/
@@ -3820,7 +3820,6 @@ https://sirlisko.com/blog
 https://site.fzxu.me/
 https://site.sebasmonia.com/
 https://siwei.io/en/
-https://sjer.red/
 https://sjhoward.co.uk/
 https://skerritt.blog/
 https://skife.org/
@@ -3866,8 +3865,6 @@ https://softwaredoug.com/
 https://solariz.de/
 https://solomon.io/
 https://some-natalie.dev/
-https://someguy.us/
-https://somethingdecent.co.uk/
 https://sonechka.bouvardia.blue/
 https://sonnet.io/
 https://sophiabits.com/
@@ -3949,6 +3946,7 @@ https://susam.net/
 https://suspendedreason.com/
 https://suze.dev/
 https://svana.name/
+https://sveinbjorn.org/
 https://svemagie.net/
 https://svnscha.de/
 https://swag.industries/
@@ -3962,7 +3960,6 @@ https://switowski.com/
 https://swyx.io/
 https://sy.st/
 https://syls.blog/
-https://sylvia.studio/
 https://synack.me/
 https://szajbus.dev/
 https://szpon.xyz/
@@ -4092,6 +4089,7 @@ https://thume.ca/
 https://thundergolfer.com/
 https://tigeroakes.com/posts/
 https://tiim.ch/
+https://tilde.green/~quinze
 https://tilde.team/~marmar22/blog/index.html
 https://tilde.town/~kzimmermann/articles/
 https://tiltingatwindmills.dev/
@@ -4190,6 +4188,7 @@ https://typing.lmorchard.com/feed/index.xml
 https://typographica.org/
 https://tyrel.dev/blog/
 https://tywayne.com/
+https://tyzbit.blog/
 https://tzovar.as/
 https://ufal.envs.net/blog.html
 https://uka.life/
@@ -4261,7 +4260,6 @@ https://virtualmoose.org/
 https://virtuwise.com/
 https://visakanv.com/
 https://vishaltelangre.com/
-https://vishnu.tech/
 https://vishnugopal.com/
 https://vishwas.tech/
 https://visitmy.website/
@@ -4287,7 +4285,6 @@ https://voussoir.net/writing
 https://voxleone.com/
 https://vrroom.github.io/
 https://wagslane.dev/
-https://waitingforicetime.com/
 https://waituntilnextyear.com/
 https://walknotes.com/
 https://walsh.cl/
@@ -4363,7 +4360,6 @@ https://wojteksychut.com/
 https://woltman.com/
 https://woodsprite.dev/
 https://woollywormhead.com/
-https://words.bothhands.ca/
 https://words.presgas.name/
 https://words.vanderbasch.com/
 https://wordsdeferred.com/
@@ -4537,8 +4533,8 @@ https://www.claudiokuenzler.com/
 https://www.clementchiew.me/
 https://www.clemsau.com/
 https://www.clintmcmahon.com/
-https://www.closingtags.com/
 https://www.cmason.com/
+https://www.cobblerandbard.com/
 https://www.cocoawithlove.com/
 https://www.codedge.de/
 https://www.codesections.com/
@@ -4598,7 +4594,6 @@ https://www.domainofmanythings.com/
 https://www.douglasgoulart.com/
 https://www.dpanphoto.com/
 https://www.dquach.com/
-https://www.dreamsworld.it/emanuele
 https://www.droid-boy.de/
 https://www.dsebastien.net/
 https://www.dummies-for-destruction.co.uk/random
@@ -4609,7 +4604,6 @@ https://www.dzombak.com/
 https://www.eamoncaddigan.net/posts/
 https://www.ecliptik.com/
 https://www.eddiedale.com/blog
-https://www.edwinwenink.xyz/
 https://www.eladnarra.com/blog/
 https://www.elderlogs.net/
 https://www.elidedbranches.com/
@@ -4664,6 +4658,7 @@ https://www.girlonthenet.com/
 https://www.giventotri.com/
 https://www.glbck.com/
 https://www.globalnerdy.com/
+https://www.glthr.com/
 https://www.gmarik.info/blog/
 https://www.gnufmuffin.com/
 https://www.gordonmclean.co.uk/
@@ -4836,6 +4831,7 @@ https://www.mikenikles.com/
 https://www.mikeperham.com/
 https://www.mikestreety.co.uk/rss.xml
 https://www.miketheman.net/
+https://www.minaandrawos.com/
 https://www.minor9th.com/
 https://www.miriamsuzanne.com/
 https://www.mirthpeddlers.com/
@@ -4885,7 +4881,6 @@ https://www.nitinkhanna.com/
 https://www.nitinpai.in/
 https://www.nkantar.com/
 https://www.nklswbr.com/
-https://www.nookwerks.com/
 https://www.normansoven.com/
 https://www.nortrup.dev/
 https://www.notesfromandy.com/
@@ -4914,7 +4909,6 @@ https://www.pandoricity.com/
 https://www.paolomainardi.com/posts/
 https://www.paperplanes.de/
 https://www.paradoxpairs.com/
-https://www.paritybit.ca/
 https://www.paritybits.me/
 https://www.parsonsmatt.org/
 https://www.pashabitz.com/
@@ -5018,7 +5012,6 @@ https://www.ryanfiller.com/blog
 https://www.ryangittings.co.uk/
 https://www.ryanliptak.com/
 https://www.saltycrane.com/blog/
-https://www.saminiir.com/
 https://www.sammachin.com/
 https://www.samwoolfe.com/
 https://www.sasharosenbaum.com/
@@ -5061,7 +5054,6 @@ https://www.skrasser.com/
 https://www.slashgeek.net/
 https://www.smbaker.com/
 https://www.smokingonabike.com/
-https://www.snellman.net/blog/
 https://www.sobyte.net/
 https://www.softwareengineeringtidbits.com/
 https://www.somebits.com/weblog
@@ -5172,7 +5164,6 @@ https://www.troyhunt.com/
 https://www.troyv.dev/
 https://www.trysmudford.com/blog/
 https://www.turnandwork.com/
-https://www.tyil.nl/posts/
 https://www.tylerwengerd.com/
 https://www.u18a.dedyn.io/
 https://www.umarniz.com/
@@ -5229,7 +5220,6 @@ https://www.xxaxx.com/
 https://www.xythobuz.de/
 https://www.yannpl.me/
 https://www.yashsingh.us/blog
-https://www.ybrikman.com/
 https://www.yegor256.com/
 https://www.yesthatblog.com/
 https://www.yoranbrondsema.com/
