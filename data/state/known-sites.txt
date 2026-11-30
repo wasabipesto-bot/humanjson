@@ -982,6 +982,7 @@ leibniz.khinsen.net
 leilukin.com
 lemonsieurdelaphoto.com
 leohblooms.com
+leonardobishop.net
 leonw.ong
 leouieda.com
 les-lectures-du-maki.blogspot.com
@@ -1206,6 +1207,7 @@ nivrig.com
 nizar.se
 no.silverbullet.plus
 noantlers.net
+noel.click
 nohttps.lol
 noiseprism.de
 noisydeadlines.net
@@ -1615,6 +1617,7 @@ therapistnili.com
 theredhairedstokie.co.uk
 theresmiling.eu
 thesaigoneer.bearblog.dev
+thesupertechie.codeberg.page
 thetangent.space
 thewhitepages.net
 thijmer.nl
@@ -1770,10 +1773,12 @@ xlthlx.com
 xmau.com/wp/notiziole
 xn--b1aif.camera
 xn--gckvb8fzb.com
+xxiivv.com
 yadin.com
 yadin.com/notes
 yakka.space
 yawnbox.eu
+yeechie.nl
 yorkshirehedgehogs.co.uk
 yosoybartsolo.com
 yossarian.net

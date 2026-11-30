@@ -23,13 +23,13 @@ https://ari.lt
 https://arkirus.com
 https://arne.xyz
 https://artlung.com
+https://astrius.ink
 https://asuh.com
 https://austinhuang.me
 https://avris.it
 https://ayu.land
 https://b10g.xyz
 https://bacardi55.io
-https://baderb.me
 https://balintmagyar.com
 https://balonso.com
 https://beesbuzz.biz
@@ -143,6 +143,7 @@ https://fefa.net.br
 https://felipebrasilblog.github.io
 https://fifegeo.co.uk
 https://fireburn.ru
+https://fluharty.link
 https://found-media-archive.neocities.org
 https://frasermclean.com
 https://frills.dev
@@ -189,6 +190,7 @@ https://intothebook.net
 https://irongeek.net
 https://islandinthenet.com
 https://ivanthinking.net
+https://ivikrant.net
 https://jackjamieson.net
 https://jacobandersen.dev
 https://jacobhall.net
@@ -214,7 +216,6 @@ https://jlopes.eu
 https://jmac.org
 https://joelchrono.xyz
 https://joeross.me
-https://joewheeler.co.uk
 https://johanbove.info
 https://jojeee.xyz
 https://jokerm.com
@@ -257,6 +258,7 @@ https://lifeofpablo.com
 https://logicface.co.uk
 https://lostfocus.de
 https://lucien.nogues.ca
+https://lukegrahamlandry.ca
 https://lukesempire.com
 https://lunarwatcher.codeberg.page
 https://lxak.net
@@ -346,7 +348,6 @@ https://richardgolian.com
 https://riley-tech.de
 https://riv.ar
 https://river.cat
-https://riz0me.bearblog.dev
 https://robin.is
 https://rohitfarmer.com
 https://rosipov.com
@@ -421,7 +422,7 @@ https://wesc.neocities.org
 https://wfdoujin.com
 https://willie.page
 https://winther.sysctl.dk
-https://wojtek.bratek.org
+https://wochenstart.com
 https://writerwhocodes.com
 https://www.andrlik.org
 https://www.autisticasfxxk.com
@@ -462,7 +463,6 @@ https://www.shannonkay.com
 https://www.sigfrids.world
 https://www.sophy.be
 https://www.sylvain.dev
-https://www.tejasgk.com
 https://www.thorsten-konigorski.de
 https://www.trovster.com
 https://yashgarg.dev

@@ -19,6 +19,14 @@
   "status": 200,
   "parses": true
  },
+ "https://fourbi.eu/human.json": {
+  "status": 200,
+  "parses": true
+ },
+ "https://fourbi.eu/humans.json": {
+  "status": 404,
+  "parses": false
+ },
  "https://hisvirusness.com/assets/human.json": {
   "status": 200,
   "parses": true
@@ -28,8 +36,8 @@
   "parses": false
  },
  "https://jaenis.ch/human.json": {
-  "status": null,
-  "robots": true
+  "status": 200,
+  "parses": true
  },
  "https://jmtd.net/about/human.json": {
   "status": 200,

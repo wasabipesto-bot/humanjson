@@ -1,14 +1,14 @@
 {
- "crawl_date": "2026-11-23",
+ "crawl_date": "2026-11-30",
  "counts": {
-  "sites_with_file": 302,
-  "bare_targets": 1392,
-  "edges": 2585,
-  "edges_between_files": 662,
-  "files_with_zero_vouches": 24,
-  "carried_forward": 8,
+  "sites_with_file": 306,
+  "bare_targets": 1398,
+  "edges": 2594,
+  "edges_between_files": 666,
+  "files_with_zero_vouches": 25,
+  "carried_forward": 3,
   "median_out_degree": 4,
-  "mean_out_degree": 8.6
+  "mean_out_degree": 8.5
  },
  "top_out": [
   {
@@ -28,12 +28,12 @@
    "vouches": 69
   },
   {
-   "site": "brennan.day",
-   "vouches": 67
+   "site": "rldane.space",
+   "vouches": 68
   },
   {
-   "site": "rldane.space",
-   "vouches": 66
+   "site": "brennan.day",
+   "vouches": 67
   },
   {
    "site": "vhbelvadi.com",
@@ -100,7 +100,7 @@
   },
   {
    "site": "neilzone.co.uk",
-   "vouched_by": 26,
+   "vouched_by": 27,
    "has_file": true
   },
   {
@@ -124,13 +124,13 @@
    "has_file": true
   },
   {
-   "site": "rknight.me",
+   "site": "tzovar.as",
    "vouched_by": 14,
    "has_file": true
   },
   {
-   "site": "tzovar.as",
-   "vouched_by": 13,
+   "site": "rknight.me",
+   "vouched_by": 14,
    "has_file": true
   },
   {
@@ -164,14 +164,14 @@
    "has_file": false
   },
   {
+   "site": "hamatti.org",
+   "vouched_by": 12,
+   "has_file": true
+  },
+  {
    "site": "ohhelloana.blog",
    "vouched_by": 11,
    "has_file": false
-  },
-  {
-   "site": "hamatti.org",
-   "vouched_by": 11,
-   "has_file": true
   },
   {
    "site": "foosel.net",
@@ -281,22 +281,22 @@
    "vouched_by": 6
   }
  ],
- "unvouched_sites": 88,
+ "unvouched_sites": 92,
  "trust": {
   "n_pairs_at_longest_distance": 2,
-  "largest_scc": 117,
+  "largest_scc": 119,
   "scc_sizes_top5": [
-   117,
+   119,
    8,
    5,
    4,
    4
   ],
-  "n_singleton_scc": 103,
-  "largest_wcc": 180,
-  "n_wcc": 74,
+  "n_singleton_scc": 108,
+  "largest_wcc": 183,
+  "n_wcc": 76,
   "wcc_sizes_top5": [
-   180,
+   183,
    8,
    5,
    4,
@@ -319,27 +319,27 @@
    "denisdefreyne.com",
    "janogonzalez.com"
   ],
-  "mutual_pairs": 190,
+  "mutual_pairs": 191,
   "reciprocity": 0.574,
   "largest_mutual_clique": 4,
   "largest_mutual_cliques": [
-   [
-    "gaullier.org",
-    "khinsen.net",
-    "leouieda.com",
-    "tzovar.as"
-   ],
    [
     "kamloopstaichi.org",
     "newsonaut.com",
     "theanimalreporter.com",
     "thriftmac.com"
+   ],
+   [
+    "gaullier.org",
+    "khinsen.net",
+    "leouieda.com",
+    "tzovar.as"
    ]
   ],
-  "median_reach_within_5_hops": 51,
+  "median_reach_within_5_hops": 52,
   "max_reach_within_5_hops": [
    "firesphere.dev",
-   129
+   131
   ],
   "share_reaching_half_within_5": 0.0
  },
@@ -400,11 +400,6 @@
    "dominikschwind.com",
    "lostfocus.de",
    "marcgoertz.de"
-  ],
-  [
-   "ffoodd.fr",
-   "fourbi.eu",
-   "lamecarlate.net"
   ]
  ],
  "same_owner": {
@@ -470,6 +465,7 @@
     "floppy.org.uk",
     "gilesdring.com",
     "ianrenton.com",
+    "jaenis.ch",
     "khrys.eu.org",
     "michael-simons.eu",
     "neilzone.co.uk",
@@ -484,40 +480,40 @@
   }
  ],
  "reciprocation_lag_days": {
-  "pairs_dated": 190,
-  "same_day": 80,
-  "within_week": 135,
+  "pairs_dated": 191,
+  "same_day": 81,
+  "within_week": 137,
   "median": 1,
   "p90": 120
  },
  "cctld_homophily": {
   "uk": {
-   "out": 39,
+   "out": 40,
    "same": 8,
-   "share_of_targets_with_cc": 0.05
+   "share_of_targets_with_cc": 0.049
   },
   "ca": {
    "out": 15,
    "same": 12,
    "share_of_targets_with_cc": 0.023
   },
-  "eu": {
-   "out": 14,
-   "same": 0,
-   "share_of_targets_with_cc": 0.013
-  },
   "de": {
    "out": 13,
    "same": 2,
-   "share_of_targets_with_cc": 0.04
+   "share_of_targets_with_cc": 0.039
+  },
+  "eu": {
+   "out": 12,
+   "same": 0,
+   "share_of_targets_with_cc": 0.01
   },
   "nl": {
    "out": 12,
    "same": 2,
-   "share_of_targets_with_cc": 0.017
+   "share_of_targets_with_cc": 0.02
   },
   "fr": {
-   "out": 10,
+   "out": 9,
    "same": 3,
    "share_of_targets_with_cc": 0.023
   },
@@ -535,23 +531,23 @@
  "pagerank_top": [
   {
    "site": "shkspr.mobi/blog",
-   "pr": 0.0293
+   "pr": 0.029
   },
   {
    "site": "neilzone.co.uk",
-   "pr": 0.026
+   "pr": 0.0274
   },
   {
    "site": "nicksimson.com",
-   "pr": 0.0198
+   "pr": 0.02
   },
   {
    "site": "sam.pikesley.org",
-   "pr": 0.0195
+   "pr": 0.0191
   },
   {
    "site": "neatnik.net",
-   "pr": 0.0179
+   "pr": 0.018
   },
   {
    "site": "sethmlarson.dev",
@@ -562,16 +558,20 @@
    "pr": 0.0146
   },
   {
+   "site": "onepict.com",
+   "pr": 0.0136
+  },
+  {
    "site": "hynek.me",
    "pr": 0.0131
   },
   {
-   "site": "ploum.net",
-   "pr": 0.0128
+   "site": "tzovar.as",
+   "pr": 0.0131
   },
   {
-   "site": "tzovar.as",
-   "pr": 0.0128
+   "site": "ploum.net",
+   "pr": 0.0129
   },
   {
    "site": "robida.net",
@@ -587,25 +587,21 @@
   },
   {
    "site": "tante.cc",
-   "pr": 0.0122
-  },
-  {
-   "site": "onepict.com",
    "pr": 0.012
   }
  ],
  "betweenness_top": [
   {
    "site": "neilzone.co.uk",
-   "bc": 0.0612
+   "bc": 0.0622
   },
   {
    "site": "rldane.space",
-   "bc": 0.0522
+   "bc": 0.0524
   },
   {
    "site": "tzovar.as",
-   "bc": 0.0386
+   "bc": 0.0411
   },
   {
    "site": "shkspr.mobi/blog",
@@ -617,11 +613,11 @@
   },
   {
    "site": "tante.cc",
-   "bc": 0.0318
+   "bc": 0.0328
   },
   {
    "site": "robida.net",
-   "bc": 0.0316
+   "bc": 0.0313
   },
   {
    "site": "sethmlarson.dev",
@@ -629,7 +625,7 @@
   },
   {
    "site": "shellsharks.com",
-   "bc": 0.0298
+   "bc": 0.0297
   },
   {
    "site": "joelchrono.xyz",
@@ -640,64 +636,64 @@
   "2025-03": 1,
   "2025-11": 1,
   "2026-01": 2,
-  "2026-03": 155,
+  "2026-03": 156,
   "2026-04": 40,
-  "2026-05": 24,
+  "2026-05": 25,
   "2026-06": 6,
   "2026-07": 15,
   "2026-08": 14,
   "2026-09": 24,
   "2026-10": 6,
-  "2026-11": 6
+  "2026-11": 7
  },
- "adoption_undated": 8,
+ "adoption_undated": 9,
  "vouches_by_month": {
   "2025-03": 1,
   "2025-11": 5,
   "2025-12": 8,
   "2026-01": 10,
   "2026-02": 6,
-  "2026-03": 1085,
+  "2026-03": 1088,
   "2026-04": 382,
-  "2026-05": 242,
-  "2026-06": 94,
+  "2026-05": 246,
+  "2026-06": 90,
   "2026-07": 147,
   "2026-08": 278,
-  "2026-09": 192,
-  "2026-10": 35,
-  "2026-11": 67
+  "2026-09": 191,
+  "2026-10": 37,
+  "2026-11": 72
  },
  "vouches_undated": 33,
  "pre_spec_dates": 4,
  "freshness": {
   "newest_vouch_age": {
-   "\u226430d": 16,
-   "31\u201390d": 46,
+   "\u226430d": 15,
+   "31\u201390d": 44,
    "91\u2013180d": 48,
-   ">180d": 167
+   ">180d": 173
   },
-  "newest_vouch_undated": 25,
+  "newest_vouch_undated": 26,
   "last_modified_age": {
-   "\u226430d": 76,
-   "31\u201390d": 50,
-   "91\u2013180d": 37,
+   "\u226430d": 81,
+   "31\u201390d": 52,
+   "91\u2013180d": 34,
    ">180d": 74
   },
   "last_modified_missing": 65,
-  "single_date_files": 126,
+  "single_date_files": 130,
   "active_since_june": 108,
   "files_with_vouches_on_multiple_dates": 111
  },
  "history": {
-  "files_with_archive": 214,
+  "files_with_archive": 217,
   "files_with_git_history": 80,
   "git_files_changed_after_first_commit": 37,
   "git_commits_median": 2,
   "git_last_commit_age": {
    "\u226430d": 4,
-   "31\u201390d": 14,
+   "31\u201390d": 13,
    "91\u2013180d": 13,
-   ">180d": 49
+   ">180d": 50
   },
   "vouches_removed": 30,
   "removed_by_kind": {
@@ -709,7 +705,7 @@
   },
   "by_source": {
    "wayback": {
-    "added": 476,
+    "added": 479,
     "removed": {
      "url changed": 5,
      "target offline": 3,
@@ -741,8 +737,8 @@
     "site": "burgeonlab.com",
     "removed": "ilyess.cc",
     "between": [
-     "2026-04-13",
-     "2026-11-23"
+     "2026-10-11",
+     "2026-11-30"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -751,8 +747,8 @@
     "site": "burgeonlab.com",
     "removed": "ragt.ag",
     "between": [
-     "2026-04-13",
-     "2026-11-23"
+     "2026-10-11",
+     "2026-11-30"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -792,7 +788,7 @@
     "removed": "chrisburnell.com",
     "between": [
      "2026-03-28",
-     "2026-11-23"
+     "2026-11-09"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -802,7 +798,7 @@
     "removed": "chrismcleod.dev",
     "between": [
      "2026-03-28",
-     "2026-11-23"
+     "2026-11-09"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -812,7 +808,7 @@
     "removed": "pxlnv.com",
     "between": [
      "2026-03-28",
-     "2026-11-23"
+     "2026-11-09"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -822,7 +818,7 @@
     "removed": "raymondcamden.com",
     "between": [
      "2026-03-28",
-     "2026-11-23"
+     "2026-11-09"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -832,7 +828,7 @@
     "removed": "robinrendle.com",
     "between": [
      "2026-03-28",
-     "2026-11-23"
+     "2026-11-09"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -881,10 +877,20 @@
    },
    {
     "site": "burgeonlab.com",
-    "removed": "html-chunder.neocities.org",
+    "removed": "solariz.de/",
     "between": [
      "2026-04-13",
-     "2026-11-23"
+     "2026-10-11"
+    ],
+    "source": "wayback",
+    "kind": "url changed"
+   },
+   {
+    "site": "burgeonlab.com",
+    "removed": "html-chunder.neocities.org",
+    "between": [
+     "2026-10-11",
+     "2026-11-30"
     ],
     "source": "wayback",
     "kind": "url changed"
@@ -893,8 +899,8 @@
     "site": "burgeonlab.com",
     "removed": "ilyess.cc",
     "between": [
-     "2026-04-13",
-     "2026-11-23"
+     "2026-10-11",
+     "2026-11-30"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -903,21 +909,11 @@
     "site": "burgeonlab.com",
     "removed": "ragt.ag",
     "between": [
-     "2026-04-13",
-     "2026-11-23"
+     "2026-10-11",
+     "2026-11-30"
     ],
     "source": "wayback",
     "kind": "withdrawn"
-   },
-   {
-    "site": "burgeonlab.com",
-    "removed": "solariz.de/",
-    "between": [
-     "2026-04-13",
-     "2026-11-23"
-    ],
-    "source": "wayback",
-    "kind": "url changed"
    },
    {
     "site": "chrisburnell.com",
@@ -974,7 +970,7 @@
     "removed": "binarydigit.dev",
     "between": [
      "2026-03-28",
-     "2026-11-23"
+     "2026-11-09"
     ],
     "source": "wayback",
     "kind": "url changed"
@@ -984,7 +980,7 @@
     "removed": "chrisburnell.com",
     "between": [
      "2026-03-28",
-     "2026-11-23"
+     "2026-11-09"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -994,7 +990,7 @@
     "removed": "chrismcleod.dev",
     "between": [
      "2026-03-28",
-     "2026-11-23"
+     "2026-11-09"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -1004,7 +1000,7 @@
     "removed": "crashthearcade.com",
     "between": [
      "2026-03-28",
-     "2026-11-23"
+     "2026-11-09"
     ],
     "source": "wayback",
     "kind": "target offline"
@@ -1014,7 +1010,7 @@
     "removed": "pxlnv.com",
     "between": [
      "2026-03-28",
-     "2026-11-23"
+     "2026-11-09"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -1024,7 +1020,7 @@
     "removed": "raymondcamden.com",
     "between": [
      "2026-03-28",
-     "2026-11-23"
+     "2026-11-09"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -1034,7 +1030,7 @@
     "removed": "robinrendle.com",
     "between": [
      "2026-03-28",
-     "2026-11-23"
+     "2026-11-09"
     ],
     "source": "wayback",
     "kind": "withdrawn"
@@ -1150,47 +1146,48 @@
     "kind": "same-day edit"
    }
   ],
-  "vouches_added_in_later_versions": 692,
+  "vouches_added_in_later_versions": 695,
   "archived_files_now_missing": [
    "https://akselmo.dev/human.json",
    "https://bobbyhiltz.com/human.json",
+   "https://fourbi.eu/human.json",
    "https://html-chunder.neocities.org/human.json",
-   "https://jaenis.ch/human.json",
    "https://lazybea.rs/human.json",
    "https://misterchrisjones.ca/human.json",
    "https://post-tenebras-lire.net/human.json",
-   "https://voxelmanip.se/human.json",
    "https://yawnbox.eu/human.json"
   ]
  },
  "bare_target_status": {
-  "no-human-json": 1211,
-  "timeout": 66,
-  "robots": 44,
+  "no-human-json": 1235,
+  "timeout": 54,
   "unprobed": 43,
-  "err": 27,
+  "robots": 43,
+  "err": 21,
+  "declared-but-robots": 1,
   "declared-but-http404": 1
  },
  "declared_but_broken": [
   "danielsenff.de",
   "dpogue.ca",
+  "fourbi.eu",
   "harrycresswell.com",
   "shayneparkinson.com",
   "srvanderplas.github.io",
-  "voxelmanip.se"
+  "takeonrules.com"
  ],
  "compliance": {
   "versions": {
-   "0.1.1": 286,
+   "0.1.1": 290,
    "1": 4,
    "0.1": 3,
-   "0.1.2": 2,
    "1.0.0": 2,
-   "0.0.1": 1,
+   "0.1.2": 2,
    "0.1.0": 1,
-   "0.1.6": 1,
+   "1.1.0": 1,
    "0.1.4": 1,
-   "1.1.0": 1
+   "0.0.1": 1,
+   "0.1.6": 1
   },
   "lenient_parse": [
    "albert.rierol.net",
@@ -1198,17 +1195,17 @@
    "cygnoir.net",
    "tuskito.neocities.org"
   ],
-  "cors_star": 114,
+  "cors_star": 116,
   "content_type": {
-   "application/json": 296,
+   "application/json": 300,
    "none": 3,
    "text/json": 1,
-   "text/plain": 1,
-   "application/manifest+json": 1
+   "application/manifest+json": 1,
+   "text/plain": 1
   },
   "discovery_via": {
    "fallback": 29,
-   "link": 279
+   "link": 287
   },
   "self_vouch": 20,
   "extra_top_level_keys": {
@@ -1219,15 +1216,15 @@
    "type": 1,
    "required": 1,
    "properties": 1,
+   "comment": 1,
    "updated_at": 1,
-   "_comment": 1,
-   "comment": 1
+   "_comment": 1
   },
   "vouch_extra_keys": {},
   "undated_vouches": 33
  },
  "tlds": {
-  "com": 90,
+  "com": 91,
   "net": 32,
   "org": 26,
   "dev": 20,
@@ -1237,31 +1234,31 @@
   "me": 11,
   "ca": 7,
   "fr": 7,
-  "nl": 5,
-  "eu": 4,
+  "nl": 6,
   "info": 4,
   "space": 4,
   "blog": 3,
+  "eu": 3,
+  "page": 3,
   "xyz": 3,
   "art": 2,
   "camera": 2,
-  "cc": 2,
-  "ing": 2
+  "cc": 2
  },
  "platforms": {
-  "own domain": 286,
+  "own domain": 289,
   "github.io": 9,
   "neocities.org": 4,
-  "tilde.": 1,
+  "codeberg.page": 2,
   "pages.dev": 1,
-  "codeberg.page": 1
+  "tilde.": 1
  },
  "sample": {
   "sample-webring": {
    "listed_hosts": 475,
    "reachable": 448,
-   "with_human_json": 25,
-   "rate": 0.0558,
+   "with_human_json": 26,
+   "rate": 0.058,
    "robots_blocked": 16,
    "hits": [
     "aldur.blog",
@@ -1288,15 +1285,16 @@
     "rossabaker.com",
     "thomashodson.com",
     "trovster.com",
-    "villapirorum.netlify.app"
+    "villapirorum.netlify.app",
+    "yeechie.nl"
    ]
   },
   "sample-blogroll": {
    "listed_hosts": 1307,
-   "reachable": 1229,
+   "reachable": 1236,
    "with_human_json": 47,
-   "rate": 0.0382,
-   "robots_blocked": 40,
+   "rate": 0.038,
+   "robots_blocked": 41,
    "hits": [
     "aartaka.me",
     "andregarzia.com",
@@ -1348,11 +1346,11 @@
    ]
   },
   "sample-indieblog": {
-   "listed_hosts": 5280,
-   "reachable": 5042,
-   "with_human_json": 96,
-   "rate": 0.019,
-   "robots_blocked": 97,
+   "listed_hosts": 5319,
+   "reachable": 5156,
+   "with_human_json": 99,
+   "rate": 0.0192,
+   "robots_blocked": 95,
    "hits": [
     "aaronczichon.de",
     "aartaka.me",
@@ -1399,6 +1397,7 @@
     "hisvirusness.com",
     "huffstler.github.io",
     "hynek.me",
+    "jaenis.ch",
     "jamesbaum.co.uk",
     "jamesmead.org",
     "jeanmarielafon.com",
@@ -1428,6 +1427,7 @@
     "rdck.dev",
     "rknight.me",
     "rldane.space",
+    "roguelazer.com",
     "rwblickhan.org",
     "sethmlarson.dev",
     "shellsharks.com",
@@ -1449,14 +1449,15 @@
     "villapirorum.netlify.app",
     "vzqk50.com",
     "xlthlx.com",
-    "yadin.com"
+    "yadin.com",
+    "yeechie.nl"
    ]
   }
  },
  "sample_combined": {
-  "reachable_hosts": 5668,
-  "with_human_json": 110,
-  "rate": 0.0194
+  "reachable_hosts": 5777,
+  "with_human_json": 113,
+  "rate": 0.0196
  },
  "sample_only_sites": [
   "andregarzia.com",
@@ -1477,14 +1478,16 @@
   "michaelbrooks.co.uk",
   "myles.garden",
   "open-time.net",
+  "roguelazer.com",
   "simoncox.com",
   "stefanjudis.com",
   "thega.me.uk",
-  "yadin.com"
+  "yadin.com",
+  "yeechie.nl"
  ],
  "churn": {
-  "hosts_checked": 1387,
-  "robots_hosts_checked": 41,
+  "hosts_checked": 1395,
+  "robots_hosts_checked": 40,
   "had_file": {
    "acdw.net": {
     "now": "blocks crawlers (robots.txt)",
@@ -1501,6 +1504,10 @@
    "edleeman.co.uk": {
     "now": "file still served (not discoverable from the homepage)",
     "first_seen": "20260424"
+   },
+   "fourbi.eu": {
+    "now": "file still served (not discoverable from the homepage)",
+    "first_seen": "20260419"
    },
    "geedea.pro": {
     "now": "blocks crawlers (robots.txt)",
@@ -1523,7 +1530,7 @@
     "first_seen": "20260922"
    },
    "jaenis.ch": {
-    "now": "blocks crawlers (robots.txt)",
+    "now": "has a file under a sub-path (not churn)",
     "first_seen": "20260526"
    },
    "jmtd.net": {
@@ -1576,20 +1583,20 @@
    }
   },
   "by_outcome": {
-   "blocks crawlers (robots.txt)": 8,
+   "blocks crawlers (robots.txt)": 7,
    "file gone": 5,
-   "file still served (not discoverable from the homepage)": 3,
-   "has a file under a sub-path (not churn)": 6
+   "file still served (not discoverable from the homepage)": 4,
+   "has a file under a sub-path (not churn)": 7
   }
  },
  "provenance": {
-  "vouch": 139,
-  "seeds-2026-10-05-csv.txt": 89,
+  "vouch": 137,
+  "seeds-2026-10-05-csv.txt": 93,
   "github-seeds.txt": 20,
   "research-seeds.txt": 18,
-  "sample-indieblog.txt": 13,
+  "sample-indieblog.txt": 14,
   "sample-blogroll.txt": 7,
-  "sample-webring.txt": 6,
+  "sample-webring.txt": 7,
   "alias-only": 5,
   "codeberg-seeds.txt": 3,
   "known-sites.txt": 1,
