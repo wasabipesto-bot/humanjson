@@ -192,7 +192,6 @@ http://radex.io/
 http://raganwald.com/
 http://ranprieur.com/
 http://ratfactor.com/
-http://raynicholus.com/posts
 http://resc.net/
 http://ricardomartins.cc/
 http://ridiculousfish.com/blog/
@@ -224,6 +223,7 @@ http://stffrdhrn.github.io/
 http://stroobants.dev/rss.xml
 http://struanfraser.co.uk/blog
 http://subpixel.space/
+http://sugarenia.com/
 http://sven.stormbind.net/blog/
 http://tamara.blot.im/
 http://teachertomsblog.blogspot.com/
@@ -242,7 +242,6 @@ http://unoriginalcraft.blogspot.com/
 http://urbanflyfisher.com/
 http://verisimilitudes.net/
 http://veritas.hurty.net/
-http://vool.ie/
 http://walkingarizona.blogspot.com/
 http://weblog.jamisbuck.org/
 http://whathelpsthehomeless.blogspot.com/
@@ -378,7 +377,6 @@ https://adast.dk/
 https://addenda.ghost.io/
 https://addisoncrump.info/
 https://addyosmani.com/
-https://adhoc.systems/
 https://adithyanair.com/
 https://adityarohilla.com/
 https://adl1995.github.io/
@@ -431,6 +429,7 @@ https://aldur.blog/
 https://alecmuffett.com/
 https://aleemshaun.com/
 https://aleksei.dev/
+https://alemann.dev/
 https://alesandroortiz.com/
 https://alesruzicka.eu/blog/eng/
 https://alessandrocuzzocrea.com/
@@ -485,6 +484,7 @@ https://amanhimself.dev/
 https://amann.dev/
 https://amberwilliams.io/
 https://ambiguous.name/
+https://amble.blog/
 https://americancynic.net/
 https://amerpie.lol/
 https://ameye.dev/
@@ -780,6 +780,7 @@ https://bight.dev/
 https://bill.harding.blog/
 https://billson.me/
 https://billwadge.com/
+https://billy.barrow.nz/blog
 https://binarydigit.net/
 https://binaryigor.com/
 https://binyam.in/
@@ -1019,6 +1020,7 @@ https://blog.quipu-strands.com/
 https://blog.rachelbinx.com/
 https://blog.raed.dev/
 https://blog.rahix.de/
+https://blog.randombits.host/
 https://blog.randomstring.org/
 https://blog.raymond.burkholder.net/
 https://blog.reachsumit.com/
@@ -1182,6 +1184,8 @@ https://brntn.me/
 https://brokensandals.net/
 https://brokenstar.blog/
 https://brr.fyi/
+https://bruceediger.com/
+https://bryanalexander.org/
 https://bryandesrosiers.com/
 https://bryanhogan.com/
 https://bryanlrobinson.com/
@@ -1432,6 +1436,7 @@ https://cssence.com/rss.xml
 https://csswizardry.com/
 https://cubicgarden.com/
 https://cujo.casa/
+https://current.workingdirectory.net/
 https://cyanbane.com/
 https://cyb.org.uk/
 https://cyberb.space/
@@ -1590,7 +1595,6 @@ https://devlog.hexops.com/
 https://devon.lol/feed.xml
 https://devopsjournal.io/
 https://devshrine.net/blog/
-https://devtails.xyz/
 https://devwithahammer.wordpress.com/
 https://devyarns.com/
 https://devyn.ca/blog/
@@ -1701,6 +1705,7 @@ https://dziurdzia.pl/
 https://e-dorigatti.github.io/
 https://e-dt.xyz/
 https://eaf4.com/
+https://eamag.me/
 https://earth.hoyd.net/
 https://easyperf.net/
 https://eay.cc/
@@ -1712,6 +1717,7 @@ https://eden.bearblog.dev/
 https://edjohnsonwilliams.co.uk/
 https://edleeman.co.uk/
 https://edoardob.blog/
+https://educatedkanak.de/
 https://eev.ee/
 https://eevis.codes/blog
 https://efertone.me/
@@ -1762,7 +1768,6 @@ https://epiccoleman.com/posts/index.html
 https://er4hn.info/
 https://eric-pierce.com/
 https://eric.pe/terson
-https://ericfoltin.com/
 https://erickhun.com/
 https://ericlippert.com/
 https://ericmurphy.xyz/blog/
@@ -1801,7 +1806,6 @@ https://everything.delivery/
 https://everything.intellectronica.net/
 https://evilcookie.de/
 https://eviltrout.com/
-https://eviltyrant.com/wordpress
 https://evjang.com/
 https://excited-pixels.com/
 https://exilelifestyle.com/
@@ -1886,9 +1890,9 @@ https://francisrub.io/
 https://francois.aichelbaum.com/
 https://francoisbest.com/posts
 https://frandszk.neocities.org/
+https://frankforce.com/
 https://frankmcpherson.blog/
 https://frankmeeuwsen.com/
-https://frankpanduh.com/
 https://franksting.writeas.com/
 https://frans.today/
 https://franz.hamburg/writing.html
@@ -2201,6 +2205,7 @@ https://invisibleup.com/
 https://iridakos.com/
 https://irongeek.net/
 https://isaacpatternproject.com/blog
+https://isellsoap.net/
 https://ishan.co/
 https://ishan.page/
 https://islandinthenet.com/
@@ -2374,7 +2379,6 @@ https://john.colagioia.net/blog/
 https://john.philpin.com/
 https://john.soban.ski/
 https://johnholdun.com/
-https://johnjohnston.info/blog
 https://johnjonesfour.com/
 https://johnlindquist.com/
 https://johnmackintosh.net/
@@ -2519,6 +2523,7 @@ https://kevincox.ca/
 https://kevingrandjean.ch/
 https://kevinisageek.org/
 https://kevinkle.in/
+https://kevinlondon.com/
 https://kevinspencer.org/posts
 https://kevq.uk/
 https://kevquirk.com/
@@ -2529,7 +2534,6 @@ https://khalidabuhakmeh.com/
 https://khang06.github.io/
 https://khleedril.org/blog
 https://khromov.se/
-https://kiakamgar.com/
 https://kieranhealy.org/
 https://kiko.io/
 https://kilianvalkhof.com/
@@ -2747,7 +2751,6 @@ https://lunalux.io/
 https://lunasgaminglog.com/
 https://lury.cz/
 https://luten.dev/
-https://luxagraf.net/
 https://lwgmnz.me/
 https://lynnandtonic.com/
 https://lynnandtonicblog.com/
@@ -2792,6 +2795,7 @@ https://malura.de/
 https://manaworm.com/
 https://manualdousuario.net/
 https://manuel-strehl.de/
+https://manuel.is/posts/
 https://manuel.kiessling.net/
 https://manuelmoreale.com/
 https://manueluberti.eu/
@@ -2876,6 +2880,7 @@ https://matthewpennell.com/
 https://matthewroach.me/
 https://matthewsheret.wordpress.com/
 https://matthewshields.co.uk/
+https://matthewstrom.com/
 https://matthewtift.com/
 https://matthewtrent.me/blog
 https://matthiasnoback.nl/
@@ -3056,7 +3061,6 @@ https://morningporch.com/
 https://morningtunes.music.blog/
 https://mortagarden.xyz/
 https://mortenson.coffee/
-https://mortzu.de/
 https://moscardino.net/
 https://mostlyinvisible.com/
 https://mostlytrue.life/
@@ -3319,6 +3323,7 @@ https://p83.nl/rss
 https://pablomurad.com/
 https://pachulski.me/
 https://paco.sh/
+https://padiracinnovation.org/News/
 https://paintedpixelsblog.wordpress.com/
 https://paleofuture.com/blog/
 https://palone.blog/
@@ -3408,7 +3413,6 @@ https://philipwalton.com/
 https://philna.sh/
 https://philwilson.org/
 https://phloe.co/
-https://phoenixtrap.com/
 https://photos.raygrasso.com/
 https://piccalil.li/
 https://pierre.io/
@@ -3417,7 +3421,6 @@ https://pikselkraft.fr/
 https://pilabor.com/
 https://pilledtexts.com/
 https://pimoore.ca/
-https://pin2.io/
 https://pinkgallica.com/
 https://piperhaywood.com/
 https://piraces.dev/
@@ -3438,7 +3441,6 @@ https://pocketarc.com/
 https://podviaznikov.com/
 https://polgarp.com/
 https://polytechnic.co.uk/blog/
-https://pomb.us/
 https://poohitan.com/
 https://poor.dev/
 https://popcar.bearblog.dev/
@@ -3471,6 +3473,7 @@ https://programming.bogdanbucur.eu/
 https://prologuist.blogspot.com/
 https://protesilaos.com/news
 https://protokoll-01.pages.dev/
+https://prry.uk/
 https://prtksxna.com/
 https://psocha.co.uk/
 https://ptrbrynt.com/
@@ -3567,6 +3570,7 @@ https://renkotsuban.com/
 https://renpowell.com/
 https://repetitions.de/posts/
 https://reprog.wordpress.com/
+https://resumismo.blog.br/
 https://retiredmartin.com/
 https://retrofun.pl/
 https://revi.blog/
@@ -3580,7 +3584,10 @@ https://richardswsmith.wordpress.com/
 https://richlyevocative.net/
 https://richteenager.mataroa.blog/
 https://ricos.site/
+https://riess.dev/
 https://riffraff.info/
+https://rinzewind.org/blog-en/
+https://rinzewind.org/blog-es/
 https://rishidass.net/
 https://rishigoomar.com/
 https://rishikeshs.com/
@@ -3636,6 +3643,7 @@ https://rolltop-indigo.blogspot.com/
 https://romanvesely.com/
 https://romanzipp.com/
 https://ronaldsvilcins.com/
+https://rosano.ca/
 https://rosecurify.com/
 https://rosia.me/
 https://rosipov.com/
@@ -3645,6 +3653,7 @@ https://rowan.fyi/
 https://rowanmanning.com/
 https://roy.io/
 https://roytang.net/all/
+https://roytang.net/blog/
 https://royvanrijn.com/
 https://rrich.io/
 https://rstraub.com/
@@ -3815,7 +3824,6 @@ https://siderite.dev/
 https://sidewalken.com/
 https://sideways-view.com/
 https://sidney.me/writing
-https://sidneys1.com/
 https://sidsite.com/
 https://siemens.blog/index/
 https://sightlessscribbles.com/
@@ -3969,7 +3977,6 @@ https://sun-envidiado.com/
 https://superuserdone.com/posts/
 https://suricrasia.online/blog
 https://surly.dev/
-https://surma.dev/
 https://susam.net/
 https://suspendedreason.com/
 https://suze.dev/
@@ -4008,7 +4015,6 @@ https://tangiblelife.net/
 https://tanmaysarkar.hashnode.dev/
 https://tannerdolby.com/writing/
 https://tante.cc/
-https://tantek.com/
 https://taonaw.com/
 https://taoofmac.com/
 https://tashian.com/articles/
@@ -4377,7 +4383,6 @@ https://wimvanderbauwhede.github.io/
 https://win-vector.com/
 https://wingolog.org/
 https://winnerwind.in/
-https://winnielim.org/
 https://winther.sysctl.dk/
 https://wion.com/
 https://wip.tf/
@@ -4426,7 +4431,6 @@ https://www.acdw.net/
 https://www.adamdjbrett.com/
 https://www.adamsdesk.com/
 https://www.adamtuliper.com/
-https://www.adyxax.org/blog/
 https://www.akalin.com/
 https://www.alanzucconi.com/
 https://www.albertyw.com/
@@ -4638,6 +4642,7 @@ https://www.dzombak.com/
 https://www.eamoncaddigan.net/posts/
 https://www.ecliptik.com/
 https://www.eddiedale.com/blog
+https://www.edwinwenink.xyz/
 https://www.eladnarra.com/blog/
 https://www.elderlogs.net/
 https://www.elidedbranches.com/
@@ -4683,7 +4688,6 @@ https://www.gdcorner.com/
 https://www.georgeho.org/
 https://www.georgesaines.com/
 https://www.georgeyw.com/
-https://www.gesteves.com/
 https://www.gexos.org/
 https://www.ghastlymirror.xyz/
 https://www.gibney.org/
@@ -4851,7 +4855,6 @@ https://www.meg.dev/
 https://www.metabrew.com/
 https://www.metachris.com/
 https://www.mgasch.com/
-https://www.mgaudet.ca/
 https://www.micah.soy/
 https://www.michaelbromley.co.uk/
 https://www.michaelcrump.net/
@@ -4935,7 +4938,6 @@ https://www.onli-blogging.de/
 https://www.onswiftwings.com/
 https://www.otherstrangeness.com/
 https://www.otl-hga.net/
-https://www.ottorask.com/
 https://www.outcoldman.com/
 https://www.ovl.design/text/
 https://www.owlcode.eu/
@@ -4991,7 +4993,6 @@ https://www.positech.co.uk/cliffsblog
 https://www.preethamrn.com/
 https://www.productiverage.com/
 https://www.prograham.net/
-https://www.protozoic.com/
 https://www.pschua.com/
 https://www.ptrdev.com/
 https://www.pvk.ca/
@@ -5023,6 +5024,7 @@ https://www.richardcallaby.com/
 https://www.ricksdailytips.com/
 https://www.riklewis.com/
 https://www.riumplus.com/
+https://www.roamingthoughts.net/
 https://www.robertxiao.ca/
 https://www.robin.is/
 https://www.robinsloan.com/
@@ -5142,7 +5144,6 @@ https://www.synesthesia.co.uk/
 https://www.syrsly.com/blog
 https://www.tabsoverspaces.com/
 https://www.taiwanquest.com/
-https://www.tampham.co/
 https://www.taniarascia.com/
 https://www.tapper-ware.net/blog
 https://www.tartley.com/
@@ -5350,6 +5351,7 @@ https://zacharykai.net/
 https://zacharyparsons.co.uk/
 https://zacharyzollman.com/
 https://zachsaucier.com/blog/
+https://zachsthoughts.com/
 https://zachwaugh.com/
 https://zackproser.com/
 https://zacs.site/
