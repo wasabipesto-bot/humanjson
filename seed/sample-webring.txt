@@ -2,6 +2,7 @@ https://4cm3.dev
 https://a-grande-onda.github.io
 https://a-human-endeavour.com
 https://aaronparecki.com
+https://abhi.now
 https://adfr.io
 https://aedhonk.systems
 https://aethermug.com
@@ -17,6 +18,7 @@ https://andrewkdinh.com
 https://angrybunnyman.com
 https://apfelhammer.de
 https://apiratelifefor.me
+https://aprilscable.neocities.org
 https://arbs09.dev
 https://ari.lt
 https://arkirus.com
@@ -94,6 +96,7 @@ https://comunicacionabierta.net
 https://conflor.es
 https://confusedalex.dev
 https://conway.scot
+https://cormatt.com
 https://cosmicrose.dev
 https://creamernation.men
 https://crowdersoup.com
@@ -138,6 +141,7 @@ https://ethanruhl.dev
 https://eunoia.sayitditto.net
 https://everythingsabr.me
 https://fanrongbin.com
+https://fedi.ovh
 https://fefa.net.br
 https://felipebrasilblog.github.io
 https://fifegeo.co.uk
@@ -147,6 +151,7 @@ https://found-media-archive.neocities.org
 https://frasermclean.com
 https://frills.dev
 https://frittiert.es
+https://fullmetalbrackets.com
 https://fundamenta.micro.blog
 https://fundor333.com
 https://fusil.uk
@@ -160,7 +165,6 @@ https://gigold.me
 https://gingersysadmin.com
 https://git.schmarty.net
 https://giuliodematte.is
-https://glitch.com
 https://glyphy.com
 https://gregorlove.com
 https://gurupanguji.com
@@ -308,6 +312,7 @@ https://newsonaut.com
 https://noahie.xyz
 https://nostodnayr.net
 https://notiz.blog
+https://ogeer.org
 https://ohhelloana.blog
 https://outer-outer.space
 https://owencompher.me
@@ -342,7 +347,6 @@ https://realize.be
 https://reeswrites.com
 https://reillyspitzfaden.com
 https://rexbarrett.com
-https://rfonte.kiti.dev
 https://richardgolian.com
 https://riley-tech.de
 https://riv.ar
@@ -360,10 +364,12 @@ https://saneef.com
 https://sanlive.com
 https://sawv.org
 https://scaglio.id
+https://schafe-sind-bessere-rasenmaeher.de
 https://scientiac.space
 https://seaglade.dev
 https://seirdy.one
 https://sfl.pro.br
+https://shellsharks.com
 https://sherylvernon.neocities.org
 https://silencingmachine.org
 https://simply.jenett.org
@@ -413,6 +419,7 @@ https://volpeon.ink
 https://vonexplaino.com
 https://waterpigs.co.uk
 https://wcygan.net
+https://web.ducokuijer.nl
 https://wehavetoask.com
 https://weidok.al
 https://weisser-zwerg.dev
@@ -438,6 +445,7 @@ https://www.foldingtime.space
 https://www.jamesleighton.com
 https://www.jansens-pott.de
 https://www.jasonshew.com
+https://www.javi.me.uk
 https://www.jmalmsten.com
 https://www.jonaharagon.com
 https://www.jvt.me
@@ -461,6 +469,7 @@ https://www.sigfrids.world
 https://www.sivertalmvik.no
 https://www.sophy.be
 https://www.sylvain.dev
+https://www.thestudyofstarlight.com
 https://www.thorsten-konigorski.de
 https://www.trovster.com
 https://yashgarg.dev
@@ -472,4 +481,3 @@ https://zacharyzollman.com
 https://zeebots.space
 https://zerokspot.com
 https://zietlow.io
-https://zooyoo.top

@@ -20,12 +20,12 @@
   "parses": true
  },
  "https://fourbi.eu/human.json": {
-  "status": 200,
-  "parses": true
+  "status": null,
+  "error": "ConnectTimeout"
  },
  "https://fourbi.eu/humans.json": {
-  "status": 404,
-  "parses": false
+  "status": null,
+  "error": "ConnectTimeout"
  },
  "https://hisvirusness.com/assets/human.json": {
   "status": 200,
@@ -43,6 +43,10 @@
   "status": 200,
   "parses": true
  },
+ "https://jpreardon.com/human.json": {
+  "status": 200,
+  "parses": false
+ },
  "https://larlet.fr/human.json": {
   "status": null,
   "robots": true
@@ -50,6 +54,10 @@
  "https://lazybea.rs/human.json": {
   "status": null,
   "robots": true
+ },
+ "https://michal.sapka.pl/human.json": {
+  "status": 404,
+  "parses": false
  },
  "https://not-a-number.io/human.json": {
   "status": 404,
@@ -76,8 +84,8 @@
   "parses": false
  },
  "https://schafe-sind-bessere-rasenmaeher.de/human.json": {
-  "status": null,
-  "robots": true
+  "status": 200,
+  "parses": true
  },
  "https://vhbelvadi.com/human.json": {
   "status": 200,
@@ -98,6 +106,14 @@
  "https://www.hempuli.com/human/human.json": {
   "status": 200,
   "parses": true
+ },
+ "https://www.raphnet.net/human.json": {
+  "status": 200,
+  "parses": false
+ },
+ "https://www.schlosser.info/wp-content/uploads/2026/03/human.json": {
+  "status": 200,
+  "parses": false
  },
  "https://xlthlx.com/human.json": {
   "status": 200,

@@ -318,6 +318,7 @@ castleseftonpress.co.uk
 casualvillain.com
 catecheticconverter.com
 catileptic.tech
+ccriss92.bearblog.dev
 cedmax.net
 cedon.dev
 chagratt.site
@@ -446,6 +447,7 @@ dbushell.com
 ddlyh.smol.pub
 dead.garden
 deadscorpionranch.bearblog.dev
+deanwesleysmith.com
 dearstrangethings.substack.com
 decaro.la
 decentfilms.com
@@ -763,6 +765,7 @@ huffstler.github.io/blog
 hugovk.dev
 hund.linuxkompis.se
 hunden.linuxkompis.se
+hundstrasse.com
 huonw.github.io
 hwstn.com
 hynek.me
@@ -781,6 +784,7 @@ imfineimfine.com
 imperfect.bearblog.dev
 improbableisland.com
 imrannazar.com
+info.vaughngh.com
 infosec.exchange/@j4ckofalltrades
 infrequently.org
 ink.v1sta.xyz
@@ -949,6 +953,7 @@ kjz.im
 kniebes.com
 knolleary.net
 konstantintutsch.com
+koodarikuiskaaja.fi
 koolinus.net
 koolinus.net/blog
 korben.info
@@ -1601,6 +1606,7 @@ thatoddshade.is-a.dev
 thatsmood.com
 the-challenge.bearblog.dev
 the-hug.org/paul/wibblings.html
+thealmightybacklog.wordpress.com
 theangrygm.com
 theanimalreporter.com
 theblipbloop.github.io
@@ -1672,6 +1678,7 @@ txmn.tk
 tylersticka.com
 tymoon.eu
 tzovar.as
+ukfilmnerd.wordpress.com
 ulrikeneidel.de
 uncharted-worlds.org/blog
 undef.me
@@ -1737,6 +1744,7 @@ wheresyoured.at
 whitep4nth3r.com
 whynothugo.nl
 wiki.achintyarao.in
+wikimedia.cat
 wikiquedia.com
 wilkinson.graphics
 willmcgugan.com

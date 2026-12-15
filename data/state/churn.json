@@ -76,6 +76,10 @@
 ]
 ]
 },
+"achintyarao.in": {
+"checked": 1797291958.379428,
+"rows": []
+},
 "acook.jp": {
 "checked": 1795453123.7189486,
 "rows": []
@@ -1624,6 +1628,10 @@
 "checked": 1791254191.1884031,
 "rows": []
 },
+"deanwesleysmith.com": {
+"checked": 1797291984.2106385,
+"rows": []
+},
 "dearstrangethings.substack.com": {
 "checked": 1791254191.1884031,
 "rows": []
@@ -2161,6 +2169,10 @@
 "checked": 1791254191.1884031,
 "rows": []
 },
+"fodongo.ca": {
+"checked": 1797292313.8340206,
+"rows": []
+},
 "folkmoss.space": {
 "checked": 1791254191.1884031,
 "rows": []
@@ -2175,6 +2187,10 @@
 },
 "forgeandcraft.co.uk": {
 "checked": 1791254191.1884031,
+"rows": []
+},
+"forkingmad.blog": {
+"checked": 1797291959.2216456,
 "rows": []
 },
 "fourbi.eu": {
@@ -2631,6 +2647,10 @@
 "checked": 1791254191.1884031,
 "rows": []
 },
+"hundstrasse.com": {
+"checked": 1797292581.8259249,
+"rows": []
+},
 "huonw.github.io": {
 "checked": 1791254191.1884031,
 "rows": []
@@ -2681,6 +2701,10 @@
 },
 "improbableisland.com": {
 "checked": 1791254191.1884031,
+"rows": []
+},
+"info.vaughngh.com": {
+"checked": 1797291662.098698,
 "rows": []
 },
 "infosec.exchange": {
@@ -3005,6 +3029,15 @@
 "checked": 1791254191.1884031,
 "rows": []
 },
+"jpreardon.com": {
+"checked": 1797292599.5938673,
+"rows": [
+[
+"https://jpreardon.com/human.json",
+"20261001083425"
+]
+]
+},
 "jqueralt.codeberg.page": {
 "checked": 1791254191.1884031,
 "rows": []
@@ -3195,6 +3228,10 @@
 },
 "konstantintutsch.com": {
 "checked": 1791254191.1884031,
+"rows": []
+},
+"koodarikuiskaaja.fi": {
+"checked": 1797292624.9123397,
 "rows": []
 },
 "koolinus.net": {
@@ -3722,6 +3759,15 @@
 "michaelkupietz.com": {
 "checked": 1791254191.1884031,
 "rows": []
+},
+"michal.sapka.pl": {
+"checked": 1797291673.8127096,
+"rows": [
+[
+"https://michal.sapka.pl/human.json",
+"20260330012340"
+]
+]
 },
 "michelbeauvisage.com": {
 "checked": 1791254191.1884031,
@@ -4556,6 +4602,15 @@
 "checked": 1791254191.1884031,
 "rows": []
 },
+"raphnet.net": {
+"checked": 1797292703.0481472,
+"rows": [
+[
+"https://www.raphnet.net/human.json",
+"20260520005057"
+]
+]
+},
 "ratfactor.com": {
 "checked": 1791254191.1884031,
 "rows": []
@@ -4833,6 +4888,15 @@
 "schepp.dev": {
 "checked": 1791254191.1884031,
 "rows": []
+},
+"schlosser.info": {
+"checked": 1797292737.4394736,
+"rows": [
+[
+"https://www.schlosser.info/wp-content/uploads/2026/03/human.json",
+"20260921105234"
+]
+]
 },
 "science-in-the-digital-era.khinsen.net": {
 "checked": 1791254191.1884031,
@@ -5250,6 +5314,10 @@
 "checked": 1791254191.1884031,
 "rows": []
 },
+"tech.skylar.tel": {
+"checked": 1797292784.7580478,
+"rows": []
+},
 "technomancy.us": {
 "checked": 1791254191.1884031,
 "rows": []
@@ -5304,6 +5372,10 @@
 },
 "the-hug.org": {
 "checked": 1791254191.1884031,
+"rows": []
+},
+"thealmightybacklog.wordpress.com": {
+"checked": 1797292837.9555433,
 "rows": []
 },
 "theangrygm.com": {
@@ -5538,6 +5610,10 @@
 "checked": 1791254191.1884031,
 "rows": []
 },
+"unsoundedupdates.tumblr.com": {
+"checked": 1797292871.0485666,
+"rows": []
+},
 "unsung.aresluna.org": {
 "checked": 1791254191.1884031,
 "rows": []
@@ -5733,6 +5809,10 @@
 },
 "wiki.achintyarao.in": {
 "checked": 1791254191.1884031,
+"rows": []
+},
+"wikimedia.cat": {
+"checked": 1797292945.0163436,
 "rows": []
 },
 "wikiquedia.com": {

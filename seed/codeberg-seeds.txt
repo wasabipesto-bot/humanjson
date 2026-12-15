@@ -1,4 +1,5 @@
 http://khinsen.net
+http://rcarto.github.io
 https://0x0f.dev/
 https://abduaziz.ziyodov.uz
 https://addisoncrump.info
@@ -136,6 +137,7 @@ https://rossabaker.com/
 https://rowynn.eu
 https://runjak.codes
 https://runxiyu.org
+https://russellphillips.uk/
 https://scientiac.space
 https://scudo005.github.io/
 https://seres.eu.org
